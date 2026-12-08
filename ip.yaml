@@ -1,10 +1,10 @@
-name: ttsky25a-tinyqv
+name: tinyqv
 version: 0.1.0
 spec: '0.3'
 kind: ip
 lang: verilog
 identity:
-  slug: ttsky25a-tinyqv-tapeout-foreign
+  slug: tinyqv-xirang-foreign
   display_name: TinyQV Asteroids
   summary: 'Tiny Tapeout''s crowdsourced SoC on SKY130, the RV32EC TinyQV core with thirty-odd community peripherals, taken as a black box.'
   category: soc
